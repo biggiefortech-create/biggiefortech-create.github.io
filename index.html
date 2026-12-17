@@ -10,12 +10,13 @@
 <meta property="og:title" content="BRT GROUP — Connected. Secure. Built to perform.">
 <meta property="og:description" content="CCTV, telecom, networks, cybersecurity and software in Libya and across Africa.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://biggiefortech-create.github.io/images/founder.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23172b26'/%3E%3Ctext x='32' y='41' font-family='Arial' font-weight='700' font-size='22' fill='%23c8ef65' text-anchor='middle'%3EBRT%3C/text%3E%3C/svg%3E">
 <script src="towers.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"BRT GROUP","description":"CCTV, telecom, network engineering, cybersecurity, software and NIN enrolment services.","telephone":"+218924665679","address":{"@type":"PostalAddress","addressLocality":"Janzur, Tripoli","addressCountry":"LY"},"founder":{"@type":"Person","name":"Kelvin Okoro"},"areaServed":["Libya","Nigeria","Africa"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"BRT GROUP","description":"CCTV, telecom, network engineering, cybersecurity, software and NIN enrolment services.","telephone":"+218924665679","address":{"@type":"PostalAddress","addressLocality":"Janzur, Tripoli","addressCountry":"LY"},"founder":{"@type":"Person","name":"Kelvin Okoro","jobTitle":"Founder & CEO","image":"https://biggiefortech-create.github.io/images/founder.jpg"},"areaServed":["Libya","Nigeria","Africa"]}</script>
 <style>
 :root{--ink:#17211f;--muted:#5d6865;--paper:#f4f3ef;--soft:#eeefea;--line:#dfe3dd;--lime:#c8ef65;--olive:#5e7a27;--deep:#172b26;--deep2:#1f3832;--serif:Georgia,'Times New Roman',serif}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:84px}
@@ -148,7 +149,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(244,243,239,.88);backdro
 .filters button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .proj{background:var(--paper);border-radius:6px;overflow:hidden;transition:transform .25s}.proj:hover{transform:translateY(-3px)}
-.pimg{aspect-ratio:4/3;position:relative;background-size:cover;background-position:center}
+.pimg{aspect-ratio:4/3;position:relative;background:#13241f;overflow:hidden}
 .pimg span{position:absolute;left:14px;top:14px;font-size:12px;font-weight:700;background:rgba(244,243,239,.92);padding:5px 10px;border-radius:999px}
 .pbody{padding:20px 22px 24px}.pbody small{font-size:13px;font-weight:700;color:var(--olive)}.pbody h3{font-size:19px;margin:6px 0}.pbody p{margin:0;font-size:14px;color:var(--muted)}
 .note{font-size:13px;color:var(--muted);margin-top:18px}
@@ -193,7 +194,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(244,243,239,.88);backdro
 <style>
 .about{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
 .founder{position:relative;aspect-ratio:4/5;border-radius:8px;background:linear-gradient(160deg,#2b4a41,#172b26);overflow:hidden}
-.founder .ini{position:absolute;inset:0;display:grid;place-items:center;font:800 120px Manrope,sans-serif;color:#c8ef6522}
+.founder img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
 .founder .tag{position:absolute;left:20px;right:20px;bottom:20px;background:var(--paper);border-radius:6px;padding:16px 18px}
 .founder .tag b{display:block;font:700 18px Manrope,sans-serif}.founder .tag span{font-size:14px;color:var(--muted)}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:34px;padding-top:28px;border-top:1px solid var(--line)}
@@ -203,7 +204,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(244,243,239,.88);backdro
 </style>
 <section class="section wrap" id="about" style="padding-top:20px">
 <div class="about">
-<div class="founder reveal"><span class="ini">KO</span><div class="tag"><b>Kelvin Okoro</b><span>Founder &amp; CEO · Network and cybersecurity engineer</span></div></div>
+<div class="founder reveal"><img src="images/founder.jpg" alt="Kelvin Okoro, Founder and CEO of BRT GROUP" width="864" height="1152" loading="lazy"><div class="tag"><b>Kelvin Okoro</b><span>Founder &amp; CEO · Network and cybersecurity engineer</span></div></div>
 <div class="reveal">
 <div class="eyebrow">About BRT GROUP</div>
 <h2 class="h2">Technology should make your operation <em class="s">stronger.</em></h2>
@@ -323,21 +324,21 @@ const services=[
 document.getElementById('serviceCards').innerHTML=services.map(([t,d,i])=>`<article class="card reveal"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${i}"/></svg></span><h3>${t.replace('&','&amp;')}</h3><p>${d}</p></article>`).join('');
 
 const projects=[
- ['cctv','Surveillance · Tripoli','Embassy CCTV installation','Complete camera system for a diplomatic mission, led by our head of CCTV technicians.','#3e5a4c,#172b26'],
- ['cctv','Surveillance · Medina','Market camera network','Pole and wall cameras covering a large market with central recording.','#5b6b3a,#1f2a1a'],
- ['net','Telecom · Libya','Operator network sites','Network and wireless work for Libyan telecom operators.','#3a4e57,#15211f'],
- ['net','Networks · Tripoli','Embassy network & IT','Structured network and IT support for embassies in Libya.','#4a4f45,#1a1d18'],
- ['net','Telecom · Nigeria','Telecom & private networks','Projects with telecom companies and businesses in Nigeria.','#35505a,#14201f'],
- ['net','Wi-Fi · MikroTik','Managed hotspot','Voucher Wi-Fi hotspot managed remotely over a secure tunnel.','#4d5c33,#1b2214'],
- ['soft','Software · Education','School management system','Students, payments, staff and logins in one dashboard.','#5a5f6b,#1d2027'],
- ['soft','Software · Hospitality','Cafe point-of-sale','Sales tracking with owner alerts and a nightly report.','#6b5a44,#231d16'],
- ['soft','Software · Logistics','Delivery operations software','Windows system for orders, riders and deliveries.','#3f4d63,#161c25']
+ ['cctv','Surveillance · Tripoli','Embassy CCTV installation','Complete camera system for a diplomatic mission, led by our head of CCTV technicians.','cctv'],
+ ['cctv','Surveillance · Medina','Market camera network','Pole and wall cameras covering a large market with central recording.','market'],
+ ['net','Telecom · Libya','Operator network sites','Network and wireless work for Libyan telecom operators.','tower'],
+ ['net','Networks · Tripoli','Embassy network & IT','Structured network and IT support for embassies in Libya.','rack'],
+ ['net','Telecom · Nigeria','Telecom & private networks','Projects with telecom companies and businesses in Nigeria.','monopole'],
+ ['net','Wi-Fi · MikroTik','Managed hotspot','Voucher Wi-Fi hotspot managed remotely over a secure tunnel.','hotspot'],
+ ['soft','Software · Education','School management system','Students, payments, staff and logins in one dashboard.','school'],
+ ['soft','Software · Hospitality','Cafe point-of-sale','Sales tracking with owner alerts and a nightly report.','pos'],
+ ['soft','Software · Logistics','Delivery operations software','Windows system for orders, riders and deliveries.','delivery']
 ];
 const cats=[['all','All'],['cctv','CCTV'],['net','Networks & telecom'],['soft','Software']];
 const label={cctv:'CCTV',net:'Network',soft:'Software'};
 const grid=document.getElementById('projGrid'),fl=document.getElementById('filters');
 function draw(c){
- grid.innerHTML=projects.filter(p=>c==='all'||p[0]===c).map(p=>`<article class="proj"><div class="pimg" style="background-image:linear-gradient(140deg,${p[4]})"><span>${label[p[0]]}</span></div><div class="pbody"><small>${p[1]}</small><h3>${p[2].replace('&','&amp;')}</h3><p>${p[3]}</p></div></article>`).join('');
+ grid.innerHTML=projects.filter(p=>c==='all'||p[0]===c).map(p=>`<article class="proj"><div class="pimg">${projectArt(p[4],p[2])}<span>${label[p[0]]}</span></div><div class="pbody"><small>${p[1]}</small><h3>${p[2].replace('&','&amp;')}</h3><p>${p[3]}</p></div></article>`).join('');
  fl.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===c));
 }
 fl.innerHTML=cats.map(([k,v])=>`<button type="button" data-c="${k}">${v}</button>`).join('');
