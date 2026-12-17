@@ -83,7 +83,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(244,243,239,.88);backdro
 <h1>Connected.<br>Secure. <em class="s">Built to perform.</em></h1>
 <p class="lead">BRT GROUP designs, installs and supports CCTV, telecom, network and cybersecurity systems for embassies, telecom operators and businesses in Libya, Nigeria and across Africa.</p>
 <div class="actions"><a class="btn" href="#quote">Request a site survey <span aria-hidden="true">↗</span></a><a class="btn ghost" href="#work">See our projects</a></div>
-<div class="badges"><span>MikroTik MTCNA certified</span><span>Embassy-grade installations</span><span>Since 2017</span></div>
+<div class="badges"><span>Cisco · MikroTik · CompTIA certified</span><span>Embassy-grade installations</span><span>Since 2017</span></div>
 </div>
 <div class="visual" aria-hidden="true">
 <span class="ring" style="width:470px;height:470px"></span><span class="ring" style="width:340px;height:340px"></span>
@@ -209,12 +209,31 @@ header{position:sticky;top:0;z-index:20;background:rgba(244,243,239,.88);backdro
 <div class="eyebrow">About BRT GROUP</div>
 <h2 class="h2">Technology should make your operation <em class="s">stronger.</em></h2>
 <p style="color:var(--muted);font-size:17px;margin-top:18px">BRT GROUP was founded by Kelvin Okoro, a network, CCTV and cybersecurity engineer who has been delivering technology projects since 2017 and running an independent practice since 2019. He has led CCTV technician teams on embassy and large commercial installations in Tripoli, and delivered projects for telecom companies and private businesses in Nigeria and across Africa.</p>
-<div class="stats"><div><b>2017</b><span>Delivering projects</span></div><div><b>MTCNA</b><span>MikroTik certified</span></div><div><b>Embassies</b><span>Served in Tripoli</span></div></div>
+<div class="stats"><div><b>2017</b><span>Delivering projects</span></div><div><b>7</b><span>IT certifications</span></div><div><b>Embassies</b><span>Served in Tripoli</span></div></div>
 <div class="skills"><span>MikroTik</span><span>Ubiquiti</span><span>IP CCTV</span><span>Firewalls &amp; VPN</span><span>Ubuntu</span><span>Docker</span><span>n8n automation</span><span>Web &amp; app development</span><span>Hardware repair</span></div>
 </div>
 </div>
 </section>
 
+<style>
+.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.cert{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:8px;padding:18px}
+.cert .seal{flex:none;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font:800 13px Manrope,sans-serif;color:#fff;box-shadow:inset 0 0 0 3px rgba(255,255,255,.25)}
+.cert b{display:block;font:700 16px Manrope,sans-serif}.cert span{display:block;font-size:13px;color:var(--muted);line-height:1.35}.cert small{display:block;font-size:12px;font-weight:700;color:var(--olive);margin-bottom:2px}
+</style>
+<section class="section wrap" id="certifications" style="padding-top:10px">
+<div class="head reveal"><div><div class="eyebrow">Certifications</div><h2>Certified across the stack.</h2></div><p>Networking, routing, wireless, IT support and video-surveillance certifications held by our founder.</p></div>
+<div class="certs reveal" id="certList"></div>
+</section>
+<script>{const C=[
+['MikroTik','MTCNA','MikroTik Certified Network Associate','#2b5d8a'],
+['MikroTik','MTCRE','MikroTik Certified Routing Engineer','#2b5d8a'],
+['Cisco','CCNA','Cisco Certified Network Associate','#1b6f8f'],
+['CompTIA','A+','CompTIA A+ IT Support','#b8322f'],
+['CompTIA','Network+','CompTIA Network+','#b8322f','N+'],
+['Hikvision','HCSA','Hikvision Certified Security Associate','#8a2b2b'],
+['Ubiquiti','UEWA','Ubiquiti Enterprise Wireless Admin','#2f6fd1']];
+document.getElementById('certList').innerHTML=C.map(([i,a,n,c,sh])=>`<div class="cert"><span class="seal" style="background:${c}">${sh||a}</span><div><small>${i}</small><b>${a}</b><span>${n}</span></div></div>`).join('')}</script>
 <style>
 .reach{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
 .places{margin-top:28px;border-top:1px solid #2c4a42}.places div{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 20px;padding:18px 0;border-bottom:1px solid #2c4a42}.places b{font:700 19px Manrope,sans-serif;color:#fff}.places span{color:#aebcb5;font-size:15px}
@@ -303,7 +322,7 @@ footer h4{font:700 14px Manrope,sans-serif;color:#fff;margin:0 0 14px}footer ul{
 <div class="ftop">
 <div><a class="brand" href="#home"><span class="mark">BRT</span><span><b style="color:#fff">BRT</b><small style="color:#9eada5">GROUP</small></span></a><p style="margin:18px 0 0;max-width:300px">CCTV, telecom, networks, cybersecurity and software — Tripoli, Libya.</p></div>
 <div><h4>Services</h4><ul><li><a href="#services">CCTV &amp; surveillance</a></li><li><a href="#services">Telecom &amp; wireless</a></li><li><a href="#services">Networks</a></li><li><a href="#services">Cybersecurity</a></li></ul></div>
-<div><h4>Company</h4><ul><li><a href="#about">About</a></li><li><a href="#work">Projects</a></li><li><a href="network.html#rack">Network Lab</a></li><li><a href="network.html#cctv">CCTV Lab</a></li><li><a href="network.html#tower">Tower Lab</a></li><li><a href="#nin">NIN services</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+<div><h4>Company</h4><ul><li><a href="#about">About</a></li><li><a href="#work">Projects</a></li><li><a href="network.html#rack">Network Lab</a></li><li><a href="network.html#cctv">CCTV Lab</a></li><li><a href="network.html#tower">Tower Lab</a></li><li><a href="#nin">NIN services</a></li><li><a href="#certifications">Certifications</a></li><li><a href="#faq">FAQ</a></li></ul></div>
 <div><h4>Contact</h4><ul><li>+218 92 466 5679</li><li>Janzur, Tripoli</li><li>Wed – Sat</li></ul></div>
 </div>
 <div class="fbot"><span>© <span id="yr">2026</span> BRT GROUP. All rights reserved.</span><span>Connected. Secure. Built to perform.</span></div>
